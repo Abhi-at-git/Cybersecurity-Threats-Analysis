@@ -1,0 +1,33 @@
+﻿Australia,DDoS,61,1
+Australia,Malware,61,1
+Australia,Phishing,51,2
+Australia,Man-in-the-Middle,45,3
+Brazil,DDoS,61,1
+Brazil,SQL Injection,57,2
+Brazil,Phishing,54,3
+China,Ransomware,51,1
+China,Phishing,49,2
+China,DDoS,48,3
+France,Phishing,64,1
+France,SQL Injection,55,2
+France,Ransomware,51,3
+Germany,SQL Injection,62,1
+Germany,Man-in-the-Middle,49,2
+Germany,Phishing,46,3
+Germany,Ransomware,46,3
+India,Ransomware,59,1
+India,SQL Injection,55,2
+India,Phishing,51,3
+Japan,Phishing,57,1
+Japan,Man-in-the-Middle,55,2
+Japan,SQL Injection,54,3
+Russia,Ransomware,58,1
+Russia,DDoS,54,2
+Russia,SQL Injection,49,3
+Russia,Man-in-the-Middle,49,3
+UK,Phishing,64,1
+UK,DDoS,55,2
+UK,Malware,53,3
+USA,DDoS,60,1
+USA,Phishing,54,2
+USA,Ransomware,53,3

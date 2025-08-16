@@ -1,0 +1,40 @@
+﻿Australia,Zero-day,79,1
+Australia,Weak Passwords,74,2
+Australia,Unpatched Software,74,2
+Australia,Social Engineering,70,3
+Brazil,Zero-day,85,1
+Brazil,Weak Passwords,82,2
+Brazil,Social Engineering,81,3
+Brazil,Unpatched Software,62,4
+China,Social Engineering,78,1
+China,Zero-day,78,1
+China,Weak Passwords,65,2
+China,Unpatched Software,60,3
+France,Zero-day,89,1
+France,Social Engineering,77,2
+France,Unpatched Software,77,2
+France,Weak Passwords,62,3
+Germany,Unpatched Software,82,1
+Germany,Weak Passwords,73,2
+Germany,Zero-day,71,3
+Germany,Social Engineering,65,4
+India,Unpatched Software,94,1
+India,Zero-day,83,2
+India,Weak Passwords,66,3
+India,Social Engineering,65,4
+Japan,Zero-day,84,1
+Japan,Weak Passwords,81,2
+Japan,Social Engineering,74,3
+Japan,Unpatched Software,66,4
+Russia,Weak Passwords,76,1
+Russia,Unpatched Software,76,1
+Russia,Social Engineering,74,2
+Russia,Zero-day,69,3
+UK,Social Engineering,88,1
+UK,Unpatched Software,82,2
+UK,Zero-day,76,3
+UK,Weak Passwords,75,4
+USA,Weak Passwords,76,1
+USA,Social Engineering,75,2
+USA,Zero-day,71,3
+USA,Unpatched Software,65,4

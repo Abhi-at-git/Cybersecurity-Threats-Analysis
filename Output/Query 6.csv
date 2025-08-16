@@ -1,0 +1,60 @@
+﻿Australia,DDoS,61,3071.53,1
+Australia,Malware,61,3026.17,2
+Australia,Phishing,51,2911.85,3
+Australia,Man-in-the-Middle,45,2534.89,4
+Australia,Ransomware,40,2019.07,5
+Australia,SQL Injection,39,1839.49,6
+Brazil,DDoS,61,3083.66,1
+Brazil,Phishing,54,2934.49,2
+Brazil,SQL Injection,57,2893.74,3
+Brazil,Malware,51,2557.21,4
+Brazil,Man-in-the-Middle,44,2160.92,5
+Brazil,Ransomware,43,2152.60,6
+China,DDoS,48,2665.38,1
+China,Ransomware,51,2566.17,2
+China,Malware,44,2276.29,3
+China,Phishing,49,2143.74,4
+China,SQL Injection,45,2081.67,5
+China,Man-in-the-Middle,44,1981.22,6
+France,Phishing,64,3170.87,1
+France,Ransomware,51,2657.22,2
+France,SQL Injection,55,2524.11,3
+France,DDoS,50,2504.98,4
+France,Malware,47,2223.92,5
+France,Man-in-the-Middle,38,1891.18,6
+Germany,SQL Injection,62,3226.38,1
+Germany,Man-in-the-Middle,49,2986.04,2
+Germany,Malware,45,2726.08,3
+Germany,Phishing,46,2396.63,4
+Germany,Ransomware,46,2269.19,5
+Germany,DDoS,43,2188.92,6
+India,SQL Injection,55,2801.81,1
+India,Ransomware,59,2678.64,2
+India,Man-in-the-Middle,46,2376.06,3
+India,Phishing,51,2313.18,4
+India,DDoS,50,2299.43,5
+India,Malware,47,2097.00,6
+Japan,Phishing,57,3141.36,1
+Japan,SQL Injection,54,2694.23,2
+Japan,Man-in-the-Middle,55,2626.23,3
+Japan,DDoS,49,2515.52,4
+Japan,Ransomware,41,2125.44,5
+Japan,Malware,49,2094.56,6
+Russia,DDoS,54,2925.27,1
+Russia,Ransomware,58,2859.24,2
+Russia,Man-in-the-Middle,49,2471.18,3
+Russia,Malware,46,2446.15,4
+Russia,SQL Injection,49,2265.39,5
+Russia,Phishing,39,1767.50,6
+UK,DDoS,55,3143.20,1
+UK,Phishing,64,3128.33,2
+UK,SQL Injection,49,2679.70,3
+UK,Man-in-the-Middle,49,2531.63,4
+UK,Malware,53,2528.71,5
+UK,Ransomware,51,2491.42,6
+USA,DDoS,60,3233.03,1
+USA,Phishing,54,2785.34,2
+USA,Ransomware,53,2660.33,3
+USA,SQL Injection,38,2150.04,4
+USA,Malware,42,1991.86,5
+USA,Man-in-the-Middle,40,1991.52,6

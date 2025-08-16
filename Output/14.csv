@@ -1,0 +1,597 @@
+﻿Australia,2015,DDoS,7,NULL,NULL
+Australia,2016,DDoS,5,7,-2
+Australia,2017,DDoS,4,5,-1
+Australia,2018,DDoS,10,4,6
+Australia,2019,DDoS,7,10,-3
+Australia,2020,DDoS,5,7,-2
+Australia,2021,DDoS,3,5,-2
+Australia,2022,DDoS,6,3,3
+Australia,2023,DDoS,6,6,0
+Australia,2024,DDoS,8,6,2
+Australia,2015,Malware,4,NULL,NULL
+Australia,2016,Malware,9,4,5
+Australia,2017,Malware,5,9,-4
+Australia,2018,Malware,5,5,0
+Australia,2019,Malware,3,5,-2
+Australia,2020,Malware,4,3,1
+Australia,2021,Malware,8,4,4
+Australia,2022,Malware,12,8,4
+Australia,2023,Malware,7,12,-5
+Australia,2024,Malware,4,7,-3
+Australia,2015,Man-in-the-Middle,2,NULL,NULL
+Australia,2016,Man-in-the-Middle,6,2,4
+Australia,2017,Man-in-the-Middle,7,6,1
+Australia,2018,Man-in-the-Middle,1,7,-6
+Australia,2019,Man-in-the-Middle,5,1,4
+Australia,2020,Man-in-the-Middle,3,5,-2
+Australia,2021,Man-in-the-Middle,6,3,3
+Australia,2022,Man-in-the-Middle,4,6,-2
+Australia,2023,Man-in-the-Middle,5,4,1
+Australia,2024,Man-in-the-Middle,6,5,1
+Australia,2015,Phishing,5,NULL,NULL
+Australia,2016,Phishing,7,5,2
+Australia,2017,Phishing,6,7,-1
+Australia,2018,Phishing,5,6,-1
+Australia,2019,Phishing,5,5,0
+Australia,2020,Phishing,3,5,-2
+Australia,2022,Phishing,8,3,5
+Australia,2023,Phishing,4,8,-4
+Australia,2024,Phishing,8,4,4
+Australia,2015,Ransomware,2,NULL,NULL
+Australia,2016,Ransomware,4,2,2
+Australia,2017,Ransomware,2,4,-2
+Australia,2018,Ransomware,3,2,1
+Australia,2019,Ransomware,2,3,-1
+Australia,2020,Ransomware,5,2,3
+Australia,2021,Ransomware,6,5,1
+Australia,2022,Ransomware,5,6,-1
+Australia,2023,Ransomware,5,5,0
+Australia,2024,Ransomware,6,5,1
+Australia,2015,SQL Injection,2,NULL,NULL
+Australia,2016,SQL Injection,3,2,1
+Australia,2017,SQL Injection,4,3,1
+Australia,2018,SQL Injection,8,4,4
+Australia,2019,SQL Injection,5,8,-3
+Australia,2020,SQL Injection,3,5,-2
+Australia,2021,SQL Injection,4,3,1
+Australia,2022,SQL Injection,4,4,0
+Australia,2023,SQL Injection,4,4,0
+Australia,2024,SQL Injection,2,4,-2
+Brazil,2015,DDoS,3,NULL,NULL
+Brazil,2016,DDoS,7,3,4
+Brazil,2017,DDoS,9,7,2
+Brazil,2018,DDoS,4,9,-5
+Brazil,2019,DDoS,5,4,1
+Brazil,2020,DDoS,6,5,1
+Brazil,2021,DDoS,10,6,4
+Brazil,2022,DDoS,3,10,-7
+Brazil,2023,DDoS,5,3,2
+Brazil,2024,DDoS,9,5,4
+Brazil,2015,Malware,7,NULL,NULL
+Brazil,2016,Malware,5,7,-2
+Brazil,2017,Malware,4,5,-1
+Brazil,2018,Malware,12,4,8
+Brazil,2019,Malware,5,12,-7
+Brazil,2020,Malware,4,5,-1
+Brazil,2021,Malware,4,4,0
+Brazil,2022,Malware,4,4,0
+Brazil,2023,Malware,3,4,-1
+Brazil,2024,Malware,3,3,0
+Brazil,2015,Man-in-the-Middle,1,NULL,NULL
+Brazil,2016,Man-in-the-Middle,6,1,5
+Brazil,2017,Man-in-the-Middle,8,6,2
+Brazil,2018,Man-in-the-Middle,3,8,-5
+Brazil,2019,Man-in-the-Middle,3,3,0
+Brazil,2020,Man-in-the-Middle,3,3,0
+Brazil,2021,Man-in-the-Middle,4,3,1
+Brazil,2022,Man-in-the-Middle,5,4,1
+Brazil,2023,Man-in-the-Middle,6,5,1
+Brazil,2024,Man-in-the-Middle,5,6,-1
+Brazil,2015,Phishing,5,NULL,NULL
+Brazil,2016,Phishing,5,5,0
+Brazil,2017,Phishing,6,5,1
+Brazil,2018,Phishing,7,6,1
+Brazil,2019,Phishing,2,7,-5
+Brazil,2020,Phishing,9,2,7
+Brazil,2021,Phishing,2,9,-7
+Brazil,2022,Phishing,8,2,6
+Brazil,2023,Phishing,6,8,-2
+Brazil,2024,Phishing,4,6,-2
+Brazil,2015,Ransomware,5,NULL,NULL
+Brazil,2016,Ransomware,1,5,-4
+Brazil,2017,Ransomware,5,1,4
+Brazil,2018,Ransomware,3,5,-2
+Brazil,2019,Ransomware,5,3,2
+Brazil,2020,Ransomware,3,5,-2
+Brazil,2021,Ransomware,6,3,3
+Brazil,2022,Ransomware,2,6,-4
+Brazil,2023,Ransomware,5,2,3
+Brazil,2024,Ransomware,8,5,3
+Brazil,2015,SQL Injection,5,NULL,NULL
+Brazil,2016,SQL Injection,5,5,0
+Brazil,2017,SQL Injection,5,5,0
+Brazil,2018,SQL Injection,4,5,-1
+Brazil,2019,SQL Injection,7,4,3
+Brazil,2020,SQL Injection,5,7,-2
+Brazil,2021,SQL Injection,8,5,3
+Brazil,2022,SQL Injection,3,8,-5
+Brazil,2023,SQL Injection,9,3,6
+Brazil,2024,SQL Injection,6,9,-3
+China,2015,DDoS,4,NULL,NULL
+China,2016,DDoS,10,4,6
+China,2017,DDoS,5,10,-5
+China,2018,DDoS,3,5,-2
+China,2019,DDoS,2,3,-1
+China,2020,DDoS,3,2,1
+China,2021,DDoS,3,3,0
+China,2022,DDoS,5,3,2
+China,2023,DDoS,4,5,-1
+China,2024,DDoS,9,4,5
+China,2015,Malware,3,NULL,NULL
+China,2016,Malware,5,3,2
+China,2017,Malware,3,5,-2
+China,2018,Malware,5,3,2
+China,2019,Malware,4,5,-1
+China,2020,Malware,5,4,1
+China,2021,Malware,3,5,-2
+China,2022,Malware,7,3,4
+China,2023,Malware,5,7,-2
+China,2024,Malware,4,5,-1
+China,2015,Man-in-the-Middle,3,NULL,NULL
+China,2016,Man-in-the-Middle,2,3,-1
+China,2017,Man-in-the-Middle,4,2,2
+China,2018,Man-in-the-Middle,3,4,-1
+China,2019,Man-in-the-Middle,5,3,2
+China,2020,Man-in-the-Middle,6,5,1
+China,2021,Man-in-the-Middle,4,6,-2
+China,2022,Man-in-the-Middle,4,4,0
+China,2023,Man-in-the-Middle,8,4,4
+China,2024,Man-in-the-Middle,5,8,-3
+China,2015,Phishing,3,NULL,NULL
+China,2016,Phishing,5,3,2
+China,2017,Phishing,7,5,2
+China,2018,Phishing,2,7,-5
+China,2019,Phishing,4,2,2
+China,2020,Phishing,6,4,2
+China,2021,Phishing,6,6,0
+China,2022,Phishing,6,6,0
+China,2023,Phishing,6,6,0
+China,2024,Phishing,4,6,-2
+China,2015,Ransomware,6,NULL,NULL
+China,2016,Ransomware,3,6,-3
+China,2017,Ransomware,2,3,-1
+China,2018,Ransomware,5,2,3
+China,2019,Ransomware,6,5,1
+China,2020,Ransomware,2,6,-4
+China,2021,Ransomware,8,2,6
+China,2022,Ransomware,8,8,0
+China,2023,Ransomware,3,8,-5
+China,2024,Ransomware,8,3,5
+China,2015,SQL Injection,5,NULL,NULL
+China,2016,SQL Injection,4,5,-1
+China,2017,SQL Injection,2,4,-2
+China,2018,SQL Injection,4,2,2
+China,2019,SQL Injection,4,4,0
+China,2020,SQL Injection,6,4,2
+China,2021,SQL Injection,7,6,1
+China,2022,SQL Injection,1,7,-6
+China,2023,SQL Injection,5,1,4
+China,2024,SQL Injection,7,5,2
+France,2015,DDoS,2,NULL,NULL
+France,2016,DDoS,7,2,5
+France,2017,DDoS,8,7,1
+France,2018,DDoS,7,8,-1
+France,2019,DDoS,6,7,-1
+France,2020,DDoS,8,6,2
+France,2021,DDoS,1,8,-7
+France,2022,DDoS,3,1,2
+France,2023,DDoS,4,3,1
+France,2024,DDoS,4,4,0
+France,2015,Malware,7,NULL,NULL
+France,2016,Malware,1,7,-6
+France,2017,Malware,4,1,3
+France,2018,Malware,3,4,-1
+France,2019,Malware,6,3,3
+France,2020,Malware,9,6,3
+France,2021,Malware,6,9,-3
+France,2022,Malware,7,6,1
+France,2023,Malware,4,7,-3
+France,2015,Man-in-the-Middle,3,NULL,NULL
+France,2016,Man-in-the-Middle,6,3,3
+France,2017,Man-in-the-Middle,4,6,-2
+France,2018,Man-in-the-Middle,1,4,-3
+France,2019,Man-in-the-Middle,4,1,3
+France,2020,Man-in-the-Middle,4,4,0
+France,2021,Man-in-the-Middle,7,4,3
+France,2022,Man-in-the-Middle,3,7,-4
+France,2023,Man-in-the-Middle,5,3,2
+France,2024,Man-in-the-Middle,1,5,-4
+France,2015,Phishing,9,NULL,NULL
+France,2016,Phishing,5,9,-4
+France,2017,Phishing,8,5,3
+France,2018,Phishing,5,8,-3
+France,2019,Phishing,6,5,1
+France,2020,Phishing,3,6,-3
+France,2021,Phishing,6,3,3
+France,2022,Phishing,6,6,0
+France,2023,Phishing,5,6,-1
+France,2024,Phishing,11,5,6
+France,2015,Ransomware,2,NULL,NULL
+France,2016,Ransomware,5,2,3
+France,2017,Ransomware,6,5,1
+France,2018,Ransomware,5,6,-1
+France,2019,Ransomware,2,5,-3
+France,2020,Ransomware,10,2,8
+France,2021,Ransomware,5,10,-5
+France,2022,Ransomware,5,5,0
+France,2023,Ransomware,6,5,1
+France,2024,Ransomware,5,6,-1
+France,2015,SQL Injection,7,NULL,NULL
+France,2016,SQL Injection,4,7,-3
+France,2017,SQL Injection,10,4,6
+France,2018,SQL Injection,7,10,-3
+France,2019,SQL Injection,5,7,-2
+France,2020,SQL Injection,4,5,-1
+France,2021,SQL Injection,7,4,3
+France,2022,SQL Injection,2,7,-5
+France,2023,SQL Injection,4,2,2
+France,2024,SQL Injection,5,4,1
+Germany,2015,DDoS,5,NULL,NULL
+Germany,2016,DDoS,6,5,1
+Germany,2017,DDoS,5,6,-1
+Germany,2018,DDoS,6,5,1
+Germany,2019,DDoS,3,6,-3
+Germany,2020,DDoS,4,3,1
+Germany,2021,DDoS,5,4,1
+Germany,2022,DDoS,5,5,0
+Germany,2023,DDoS,2,5,-3
+Germany,2024,DDoS,2,2,0
+Germany,2015,Malware,3,NULL,NULL
+Germany,2016,Malware,4,3,1
+Germany,2017,Malware,8,4,4
+Germany,2018,Malware,2,8,-6
+Germany,2019,Malware,3,2,1
+Germany,2020,Malware,2,3,-1
+Germany,2021,Malware,5,2,3
+Germany,2022,Malware,3,5,-2
+Germany,2023,Malware,7,3,4
+Germany,2024,Malware,8,7,1
+Germany,2015,Man-in-the-Middle,4,NULL,NULL
+Germany,2016,Man-in-the-Middle,6,4,2
+Germany,2017,Man-in-the-Middle,5,6,-1
+Germany,2018,Man-in-the-Middle,7,5,2
+Germany,2019,Man-in-the-Middle,3,7,-4
+Germany,2020,Man-in-the-Middle,3,3,0
+Germany,2021,Man-in-the-Middle,3,3,0
+Germany,2022,Man-in-the-Middle,5,3,2
+Germany,2023,Man-in-the-Middle,7,5,2
+Germany,2024,Man-in-the-Middle,6,7,-1
+Germany,2015,Phishing,3,NULL,NULL
+Germany,2016,Phishing,7,3,4
+Germany,2017,Phishing,4,7,-3
+Germany,2018,Phishing,5,4,1
+Germany,2019,Phishing,4,5,-1
+Germany,2020,Phishing,5,4,1
+Germany,2021,Phishing,3,5,-2
+Germany,2022,Phishing,3,3,0
+Germany,2023,Phishing,4,3,1
+Germany,2024,Phishing,8,4,4
+Germany,2015,Ransomware,4,NULL,NULL
+Germany,2016,Ransomware,4,4,0
+Germany,2017,Ransomware,8,4,4
+Germany,2018,Ransomware,5,8,-3
+Germany,2019,Ransomware,2,5,-3
+Germany,2020,Ransomware,3,2,1
+Germany,2021,Ransomware,6,3,3
+Germany,2022,Ransomware,5,6,-1
+Germany,2023,Ransomware,5,5,0
+Germany,2024,Ransomware,4,5,-1
+Germany,2015,SQL Injection,2,NULL,NULL
+Germany,2016,SQL Injection,7,2,5
+Germany,2017,SQL Injection,4,7,-3
+Germany,2018,SQL Injection,7,4,3
+Germany,2019,SQL Injection,5,7,-2
+Germany,2020,SQL Injection,10,5,5
+Germany,2021,SQL Injection,6,10,-4
+Germany,2022,SQL Injection,12,6,6
+Germany,2023,SQL Injection,8,12,-4
+Germany,2024,SQL Injection,1,8,-7
+India,2015,DDoS,4,NULL,NULL
+India,2016,DDoS,2,4,-2
+India,2017,DDoS,6,2,4
+India,2018,DDoS,8,6,2
+India,2019,DDoS,8,8,0
+India,2020,DDoS,3,8,-5
+India,2021,DDoS,2,3,-1
+India,2022,DDoS,5,2,3
+India,2023,DDoS,6,5,1
+India,2024,DDoS,6,6,0
+India,2015,Malware,6,NULL,NULL
+India,2016,Malware,2,6,-4
+India,2017,Malware,4,2,2
+India,2018,Malware,7,4,3
+India,2019,Malware,2,7,-5
+India,2020,Malware,5,2,3
+India,2021,Malware,4,5,-1
+India,2022,Malware,8,4,4
+India,2023,Malware,4,8,-4
+India,2024,Malware,5,4,1
+India,2015,Man-in-the-Middle,7,NULL,NULL
+India,2016,Man-in-the-Middle,6,7,-1
+India,2017,Man-in-the-Middle,5,6,-1
+India,2018,Man-in-the-Middle,2,5,-3
+India,2019,Man-in-the-Middle,3,2,1
+India,2020,Man-in-the-Middle,6,3,3
+India,2021,Man-in-the-Middle,4,6,-2
+India,2022,Man-in-the-Middle,5,4,1
+India,2023,Man-in-the-Middle,4,5,-1
+India,2024,Man-in-the-Middle,4,4,0
+India,2015,Phishing,4,NULL,NULL
+India,2016,Phishing,2,4,-2
+India,2017,Phishing,4,2,2
+India,2018,Phishing,9,4,5
+India,2019,Phishing,7,9,-2
+India,2020,Phishing,9,7,2
+India,2021,Phishing,2,9,-7
+India,2022,Phishing,1,2,-1
+India,2023,Phishing,7,1,6
+India,2024,Phishing,6,7,-1
+India,2015,Ransomware,6,NULL,NULL
+India,2016,Ransomware,7,6,1
+India,2017,Ransomware,6,7,-1
+India,2018,Ransomware,8,6,2
+India,2019,Ransomware,5,8,-3
+India,2020,Ransomware,6,5,1
+India,2021,Ransomware,5,6,-1
+India,2022,Ransomware,2,5,-3
+India,2023,Ransomware,10,2,8
+India,2024,Ransomware,4,10,-6
+India,2015,SQL Injection,5,NULL,NULL
+India,2016,SQL Injection,3,5,-2
+India,2017,SQL Injection,3,3,0
+India,2018,SQL Injection,7,3,4
+India,2019,SQL Injection,4,7,-3
+India,2020,SQL Injection,6,4,2
+India,2021,SQL Injection,7,6,1
+India,2022,SQL Injection,8,7,1
+India,2023,SQL Injection,7,8,-1
+India,2024,SQL Injection,5,7,-2
+Japan,2015,DDoS,5,NULL,NULL
+Japan,2016,DDoS,2,5,-3
+Japan,2017,DDoS,8,2,6
+Japan,2018,DDoS,6,8,-2
+Japan,2019,DDoS,5,6,-1
+Japan,2020,DDoS,5,5,0
+Japan,2021,DDoS,5,5,0
+Japan,2022,DDoS,8,5,3
+Japan,2023,DDoS,2,8,-6
+Japan,2024,DDoS,3,2,1
+Japan,2015,Malware,9,NULL,NULL
+Japan,2016,Malware,3,9,-6
+Japan,2017,Malware,3,3,0
+Japan,2018,Malware,1,3,-2
+Japan,2019,Malware,5,1,4
+Japan,2020,Malware,4,5,-1
+Japan,2021,Malware,4,4,0
+Japan,2022,Malware,9,4,5
+Japan,2023,Malware,5,9,-4
+Japan,2024,Malware,6,5,1
+Japan,2015,Man-in-the-Middle,4,NULL,NULL
+Japan,2016,Man-in-the-Middle,5,4,1
+Japan,2017,Man-in-the-Middle,5,5,0
+Japan,2018,Man-in-the-Middle,4,5,-1
+Japan,2019,Man-in-the-Middle,6,4,2
+Japan,2020,Man-in-the-Middle,7,6,1
+Japan,2021,Man-in-the-Middle,6,7,-1
+Japan,2022,Man-in-the-Middle,4,6,-2
+Japan,2023,Man-in-the-Middle,7,4,3
+Japan,2024,Man-in-the-Middle,7,7,0
+Japan,2015,Phishing,4,NULL,NULL
+Japan,2016,Phishing,2,4,-2
+Japan,2017,Phishing,11,2,9
+Japan,2018,Phishing,6,11,-5
+Japan,2019,Phishing,1,6,-5
+Japan,2020,Phishing,9,1,8
+Japan,2021,Phishing,6,9,-3
+Japan,2022,Phishing,7,6,1
+Japan,2023,Phishing,8,7,1
+Japan,2024,Phishing,3,8,-5
+Japan,2015,Ransomware,2,NULL,NULL
+Japan,2016,Ransomware,1,2,-1
+Japan,2017,Ransomware,5,1,4
+Japan,2018,Ransomware,5,5,0
+Japan,2019,Ransomware,2,5,-3
+Japan,2020,Ransomware,7,2,5
+Japan,2021,Ransomware,4,7,-3
+Japan,2022,Ransomware,6,4,2
+Japan,2023,Ransomware,5,6,-1
+Japan,2024,Ransomware,4,5,-1
+Japan,2015,SQL Injection,5,NULL,NULL
+Japan,2016,SQL Injection,3,5,-2
+Japan,2017,SQL Injection,9,3,6
+Japan,2018,SQL Injection,7,9,-2
+Japan,2019,SQL Injection,3,7,-4
+Japan,2020,SQL Injection,6,3,3
+Japan,2021,SQL Injection,6,6,0
+Japan,2022,SQL Injection,5,6,-1
+Japan,2023,SQL Injection,8,5,3
+Japan,2024,SQL Injection,2,8,-6
+Russia,2015,DDoS,8,NULL,NULL
+Russia,2016,DDoS,2,8,-6
+Russia,2017,DDoS,1,2,-1
+Russia,2018,DDoS,6,1,5
+Russia,2019,DDoS,3,6,-3
+Russia,2020,DDoS,8,3,5
+Russia,2021,DDoS,8,8,0
+Russia,2022,DDoS,5,8,-3
+Russia,2023,DDoS,7,5,2
+Russia,2024,DDoS,6,7,-1
+Russia,2015,Malware,6,NULL,NULL
+Russia,2016,Malware,5,6,-1
+Russia,2017,Malware,5,5,0
+Russia,2018,Malware,8,5,3
+Russia,2019,Malware,5,8,-3
+Russia,2021,Malware,3,5,-2
+Russia,2022,Malware,6,3,3
+Russia,2023,Malware,4,6,-2
+Russia,2024,Malware,4,4,0
+Russia,2015,Man-in-the-Middle,5,NULL,NULL
+Russia,2016,Man-in-the-Middle,2,5,-3
+Russia,2017,Man-in-the-Middle,7,2,5
+Russia,2018,Man-in-the-Middle,5,7,-2
+Russia,2019,Man-in-the-Middle,6,5,1
+Russia,2020,Man-in-the-Middle,7,6,1
+Russia,2021,Man-in-the-Middle,5,7,-2
+Russia,2022,Man-in-the-Middle,6,5,1
+Russia,2023,Man-in-the-Middle,1,6,-5
+Russia,2024,Man-in-the-Middle,5,1,4
+Russia,2015,Phishing,2,NULL,NULL
+Russia,2016,Phishing,5,2,3
+Russia,2017,Phishing,7,5,2
+Russia,2018,Phishing,5,7,-2
+Russia,2019,Phishing,3,5,-2
+Russia,2020,Phishing,3,3,0
+Russia,2021,Phishing,3,3,0
+Russia,2022,Phishing,5,3,2
+Russia,2023,Phishing,1,5,-4
+Russia,2024,Phishing,5,1,4
+Russia,2015,Ransomware,6,NULL,NULL
+Russia,2016,Ransomware,3,6,-3
+Russia,2017,Ransomware,5,3,2
+Russia,2018,Ransomware,4,5,-1
+Russia,2019,Ransomware,7,4,3
+Russia,2020,Ransomware,9,7,2
+Russia,2021,Ransomware,4,9,-5
+Russia,2022,Ransomware,8,4,4
+Russia,2023,Ransomware,4,8,-4
+Russia,2024,Ransomware,8,4,4
+Russia,2015,SQL Injection,4,NULL,NULL
+Russia,2016,SQL Injection,6,4,2
+Russia,2017,SQL Injection,3,6,-3
+Russia,2018,SQL Injection,5,3,2
+Russia,2019,SQL Injection,4,5,-1
+Russia,2020,SQL Injection,3,4,-1
+Russia,2021,SQL Injection,6,3,3
+Russia,2022,SQL Injection,5,6,-1
+Russia,2023,SQL Injection,7,5,2
+Russia,2024,SQL Injection,6,7,-1
+UK,2015,DDoS,4,NULL,NULL
+UK,2016,DDoS,5,4,1
+UK,2017,DDoS,5,5,0
+UK,2018,DDoS,3,5,-2
+UK,2019,DDoS,3,3,0
+UK,2020,DDoS,5,3,2
+UK,2021,DDoS,6,5,1
+UK,2022,DDoS,11,6,5
+UK,2023,DDoS,8,11,-3
+UK,2024,DDoS,5,8,-3
+UK,2015,Malware,4,NULL,NULL
+UK,2016,Malware,4,4,0
+UK,2017,Malware,4,4,0
+UK,2018,Malware,9,4,5
+UK,2019,Malware,5,9,-4
+UK,2020,Malware,2,5,-3
+UK,2021,Malware,9,2,7
+UK,2022,Malware,5,9,-4
+UK,2023,Malware,8,5,3
+UK,2024,Malware,3,8,-5
+UK,2015,Man-in-the-Middle,6,NULL,NULL
+UK,2016,Man-in-the-Middle,4,6,-2
+UK,2017,Man-in-the-Middle,7,4,3
+UK,2018,Man-in-the-Middle,5,7,-2
+UK,2019,Man-in-the-Middle,7,5,2
+UK,2020,Man-in-the-Middle,4,7,-3
+UK,2021,Man-in-the-Middle,3,4,-1
+UK,2022,Man-in-the-Middle,2,3,-1
+UK,2023,Man-in-the-Middle,5,2,3
+UK,2024,Man-in-the-Middle,6,5,1
+UK,2015,Phishing,9,NULL,NULL
+UK,2016,Phishing,8,9,-1
+UK,2017,Phishing,4,8,-4
+UK,2018,Phishing,1,4,-3
+UK,2019,Phishing,11,1,10
+UK,2020,Phishing,7,11,-4
+UK,2021,Phishing,6,7,-1
+UK,2022,Phishing,9,6,3
+UK,2023,Phishing,3,9,-6
+UK,2024,Phishing,6,3,3
+UK,2015,Ransomware,9,NULL,NULL
+UK,2016,Ransomware,8,9,-1
+UK,2017,Ransomware,2,8,-6
+UK,2018,Ransomware,6,2,4
+UK,2019,Ransomware,2,6,-4
+UK,2020,Ransomware,6,2,4
+UK,2021,Ransomware,6,6,0
+UK,2022,Ransomware,6,6,0
+UK,2023,Ransomware,2,6,-4
+UK,2024,Ransomware,4,2,2
+UK,2015,SQL Injection,2,NULL,NULL
+UK,2016,SQL Injection,7,2,5
+UK,2017,SQL Injection,5,7,-2
+UK,2018,SQL Injection,5,5,0
+UK,2019,SQL Injection,4,5,-1
+UK,2020,SQL Injection,9,4,5
+UK,2021,SQL Injection,5,9,-4
+UK,2022,SQL Injection,3,5,-2
+UK,2023,SQL Injection,6,3,3
+UK,2024,SQL Injection,3,6,-3
+USA,2015,DDoS,8,NULL,NULL
+USA,2016,DDoS,7,8,-1
+USA,2017,DDoS,7,7,0
+USA,2018,DDoS,7,7,0
+USA,2019,DDoS,6,7,-1
+USA,2020,DDoS,9,6,3
+USA,2021,DDoS,4,9,-5
+USA,2022,DDoS,3,4,-1
+USA,2023,DDoS,7,3,4
+USA,2024,DDoS,2,7,-5
+USA,2015,Malware,2,NULL,NULL
+USA,2016,Malware,3,2,1
+USA,2017,Malware,6,3,3
+USA,2018,Malware,4,6,-2
+USA,2019,Malware,5,4,1
+USA,2020,Malware,2,5,-3
+USA,2021,Malware,3,2,1
+USA,2022,Malware,3,3,0
+USA,2023,Malware,8,3,5
+USA,2024,Malware,6,8,-2
+USA,2015,Man-in-the-Middle,6,NULL,NULL
+USA,2016,Man-in-the-Middle,4,6,-2
+USA,2017,Man-in-the-Middle,6,4,2
+USA,2018,Man-in-the-Middle,5,6,-1
+USA,2019,Man-in-the-Middle,2,5,-3
+USA,2020,Man-in-the-Middle,4,2,2
+USA,2021,Man-in-the-Middle,6,4,2
+USA,2022,Man-in-the-Middle,3,6,-3
+USA,2023,Man-in-the-Middle,2,3,-1
+USA,2024,Man-in-the-Middle,2,2,0
+USA,2015,Phishing,2,NULL,NULL
+USA,2016,Phishing,9,2,7
+USA,2017,Phishing,7,9,-2
+USA,2018,Phishing,7,7,0
+USA,2019,Phishing,2,7,-5
+USA,2020,Phishing,7,2,5
+USA,2021,Phishing,7,7,0
+USA,2022,Phishing,4,7,-3
+USA,2023,Phishing,2,4,-2
+USA,2024,Phishing,7,2,5
+USA,2015,Ransomware,5,NULL,NULL
+USA,2016,Ransomware,6,5,1
+USA,2017,Ransomware,3,6,-3
+USA,2018,Ransomware,5,3,2
+USA,2019,Ransomware,5,5,0
+USA,2020,Ransomware,8,5,3
+USA,2021,Ransomware,5,8,-3
+USA,2022,Ransomware,9,5,4
+USA,2023,Ransomware,5,9,-4
+USA,2024,Ransomware,2,5,-3
+USA,2015,SQL Injection,5,NULL,NULL
+USA,2016,SQL Injection,5,5,0
+USA,2017,SQL Injection,4,5,-1
+USA,2018,SQL Injection,3,4,-1
+USA,2019,SQL Injection,4,3,1
+USA,2020,SQL Injection,3,4,-1
+USA,2021,SQL Injection,3,3,0
+USA,2022,SQL Injection,3,3,0
+USA,2023,SQL Injection,5,3,2
+USA,2024,SQL Injection,3,5,-2

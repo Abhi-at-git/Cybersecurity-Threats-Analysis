@@ -1,0 +1,42 @@
+﻿Banking,Phishing,96,1
+Banking,Man-in-the-Middle,77,2
+Banking,SQL Injection,71,3
+Banking,DDoS,71,3
+Banking,Ransomware,69,4
+Banking,Malware,61,5
+Education,Phishing,73,1
+Education,DDoS,73,1
+Education,Ransomware,71,2
+Education,Malware,70,3
+Education,SQL Injection,67,4
+Education,Man-in-the-Middle,65,5
+Government,SQL Injection,75,1
+Government,Ransomware,72,2
+Government,DDoS,71,3
+Government,Phishing,68,4
+Government,Malware,64,5
+Government,Man-in-the-Middle,53,6
+Healthcare,Malware,81,1
+Healthcare,DDoS,78,2
+Healthcare,Ransomware,77,3
+Healthcare,SQL Injection,72,4
+Healthcare,Phishing,63,5
+Healthcare,Man-in-the-Middle,58,6
+IT,DDoS,91,1
+IT,Phishing,89,2
+IT,Man-in-the-Middle,80,3
+IT,SQL Injection,77,4
+IT,Ransomware,74,5
+IT,Malware,67,6
+Retail,Phishing,89,1
+Retail,Ransomware,71,2
+Retail,Man-in-the-Middle,70,3
+Retail,Malware,68,4
+Retail,SQL Injection,63,5
+Retail,DDoS,62,6
+Telecommunications,DDoS,85,1
+Telecommunications,SQL Injection,78,2
+Telecommunications,Malware,74,3
+Telecommunications,Ransomware,59,4
+Telecommunications,Man-in-the-Middle,56,5
+Telecommunications,Phishing,51,6

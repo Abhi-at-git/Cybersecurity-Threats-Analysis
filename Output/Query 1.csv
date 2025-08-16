@@ -1,0 +1,10 @@
+﻿China,2019,Phishing,Education,80.53,773169,Hacker Group,Unpatched Software,VPN,63
+China,2019,Ransomware,Retail,62.19,295961,Hacker Group,Unpatched Software,Firewall,71
+India,2017,Man-in-the-Middle,IT,38.65,605895,Hacker Group,Weak Passwords,VPN,20
+UK,2024,Ransomware,Telecommunications,41.44,659320,Nation-state,Social Engineering,AI-based Detection,7
+Germany,2018,Man-in-the-Middle,IT,74.41,810682,Insider,Social Engineering,VPN,68
+Germany,2017,Man-in-the-Middle,Retail,98.24,285201,Unknown,Social Engineering,Antivirus,25
+Germany,2016,DDoS,Telecommunications,33.26,431262,Insider,Unpatched Software,VPN,34
+France,2018,SQL Injection,Government,59.23,909991,Unknown,Social Engineering,Antivirus,66
+India,2016,Man-in-the-Middle,Banking,16.88,698249,Unknown,Social Engineering,VPN,47
+UK,2023,DDoS,Healthcare,69.14,685927,Hacker Group,Unpatched Software,Firewall,58

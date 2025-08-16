@@ -1,0 +1,30 @@
+﻿Ransomware,Antivirus,33
+Man-in-the-Middle,VPN,35
+SQL Injection,Encryption,34
+Ransomware,Firewall,36
+Malware,AI-based Detection,37
+Man-in-the-Middle,AI-based Detection,39
+SQL Injection,VPN,37
+Phishing,Antivirus,37
+Malware,Encryption,40
+DDoS,VPN,37
+DDoS,Encryption,35
+SQL Injection,Antivirus,38
+Phishing,AI-based Detection,38
+Phishing,VPN,37
+SQL Injection,AI-based Detection,35
+DDoS,Antivirus,37
+Phishing,Encryption,32
+DDoS,AI-based Detection,35
+Man-in-the-Middle,Encryption,37
+Ransomware,Encryption,40
+DDoS,Firewall,32
+SQL Injection,Firewall,38
+Man-in-the-Middle,Firewall,36
+Malware,Firewall,35
+Malware,Antivirus,36
+Ransomware,VPN,37
+Man-in-the-Middle,Antivirus,35
+Malware,VPN,35
+Ransomware,AI-based Detection,34
+Phishing,Firewall,34
