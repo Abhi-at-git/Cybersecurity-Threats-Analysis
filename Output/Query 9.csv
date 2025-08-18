@@ -1,4 +1,5 @@
-﻿Ransomware,Antivirus,33
+﻿Attack Type,Defense Mechanism Used,Average Incident Resolution Time(in Hours)
+Ransomware,Antivirus,33
 Man-in-the-Middle,VPN,35
 SQL Injection,Encryption,34
 Ransomware,Firewall,36

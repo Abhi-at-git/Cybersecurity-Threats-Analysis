@@ -1,4 +1,5 @@
-﻿Banking,Phishing,96,1
+﻿target industry,attack type,Total attacks,Rank(basis on loss suffered)
+Banking,Phishing,96,1
 Banking,Man-in-the-Middle,77,2
 Banking,SQL Injection,71,3
 Banking,DDoS,71,3

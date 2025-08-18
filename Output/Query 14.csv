@@ -1,4 +1,5 @@
-﻿Australia,2015,DDoS,7,NULL,NULL
+﻿country,year,attack type,Total Attacks,Prev_Year_Attacks,Growth
+Australia,2015,DDoS,7,NULL,NULL
 Australia,2016,DDoS,5,7,-2
 Australia,2017,DDoS,4,5,-1
 Australia,2018,DDoS,10,4,6

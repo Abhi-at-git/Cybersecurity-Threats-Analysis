@@ -1,4 +1,5 @@
-﻿Australia,DDoS,61,3071.53,1
+﻿country,Attack Type,Total number of attacks,Loss Suffered,Rank(basis on loss suffered)
+Australia,DDoS,61,3071.53,1
 Australia,Malware,61,3026.17,2
 Australia,Phishing,51,2911.85,3
 Australia,Man-in-the-Middle,45,2534.89,4

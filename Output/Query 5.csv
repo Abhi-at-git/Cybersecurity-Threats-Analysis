@@ -1,6 +1,7 @@
-﻿DDoS
-Malware
-SQL Injection
-Man-in-the-Middle
-Ransomware
-Phishing
+﻿Attack Type,Total number of attacks
+DDoS,531
+Malware,485
+SQL Injection,503
+Man-in-the-Middle,459
+Ransomware,493
+Phishing,529
